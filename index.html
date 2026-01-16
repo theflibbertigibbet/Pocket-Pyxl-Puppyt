@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PYXL.PUPPYT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+    "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime"
+  }
+}
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
+  .font-medieval {
+    font-family: 'MedievalSharp', cursive;
+    /* A subtle shadow to give a bit of a retro screen glow/shadow effect */
+    text-shadow: 2px 2px 2px rgba(28, 42, 36, 0.1);
+  }
+  @keyframes pulse-pink {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.7); }
+    50% { box-shadow: 0 0 0 6px rgba(236, 72, 153, 0); }
+  }
+  .animate-pulse-pink {
+    animation: pulse-pink 1.5s infinite;
+  }
+</style>
+</head>
+<body class="bg-[#F4F1DE]">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
